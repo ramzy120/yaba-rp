@@ -1,0 +1,31 @@
+{
+  "name": "yaba-rp",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "tsc && vite build",
+    "start": "node build/server/index.js",
+    "dev": "vite",
+    "dev:server": "tsx server/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.187.0",
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/three": "^0.187.0",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "private": "true",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
